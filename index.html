@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sài Gòn Vi Vu - Cảnh Đẹp TP.HCM</title>
+    <style>
+        :root {
+            --accent-color: #3498db;
+            --dark-color: #2c3e50;
+            --light-bg: #f4f7f6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: var(--light-bg);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1583417319070-4a69db38a482?q=80&w=1600&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 { font-size: 3.5rem; margin-bottom: 10px; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); }
+        .hero p { font-size: 1.2rem; max-width: 700px; }
+
+        /* Navigation */
+        nav {
+            background: white;
+            padding: 15px 0;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 100;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark-color);
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover { color: var(--accent-color); }
+
+        /* Destinations Grid */
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--dark-color);
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            width: 80px;
+            height: 4px;
+            background: var(--accent-color);
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .destination-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .card:hover { transform: translateY(-10px); }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .card-content { padding: 25px; }
+        .card-content h3 { margin: 0 0 10px 0; color: var(--accent-color); }
+        .card-content p { color: #666; font-size: 0.95rem; }
+
+        footer {
+            background: var(--dark-color);
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>SÀI GÒN VI VU</h1>
+        <p>Khám phá vẻ đẹp năng động và quyến rũ của Thành phố Hồ Chí Minh - thành phố không ngủ.</p>
+    </section>
+
+    <nav>
+        <a href="#">Trang chủ</a>
+        <a href="#canh-dep">Cảnh đẹp</a>
+        <a href="#">Văn hóa</a>
+        <a href="#">Liên hệ</a>
+    </nav>
+
+    <div class="container" id="canh-dep">
+        <div class="section-title">
+            <h2>Địa Điểm Check-in Nổi Tiếng</h2>
+        </div>
+
+        <div class="destination-grid">
+            
+            <div class="card">
+                <div class="card-content">
+                    <h3>Nhà Thờ Đức Bà</h3>
+                    <p>Biểu tượng kiến trúc Pháp cổ kính với những viên gạch hồng nổi bật giữa lòng thành phố hiện đại.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-content">
+                    <h3>Landmark 81</h3>
+                    <p>Tòa nhà cao nhất Việt Nam, nơi bạn có thể ngắm nhìn toàn cảnh thành phố lung linh từ trên cao.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-content">
+                    <h3>Bưu Điện Thành Phố</h3>
+                    <p>Một kiệt tác kiến trúc Phục Hưng tuyệt đẹp, điểm đến không thể bỏ qua của mọi du khách.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Khám Phá Sài Gòn. Hình ảnh từ Unsplash.</p>
+    </footer>
+
+</body>
+</html>
